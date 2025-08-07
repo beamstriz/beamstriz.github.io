@@ -1,0 +1,66 @@
+{
+  "name": "Ana Beatriz Mota Soares",
+  "title": "Fullstack Developer",
+  "about": "About Me",
+  "softSkills": "My Soft Skills",
+  "hardSkills": "My Hard Skills",
+  "services": "My Services",
+  "projects": "My Projects",
+  "aboutMeTitle": "Who am I?",
+  "aboutMeText1": "👋 Hi, I'm Ana!",
+  "aboutMeText2": "My journey in technology started early, at age 14, when I entered technical school for IT and fell in love with solving problems through code. After participating in robotics events and scientific projects, I pursued this path and am now a Junior Java Developer, working remotely and embracing every challenge that comes my way.",
+  "aboutMeText3": "Previously, I completed a two-year internship at the Advocacia-Geral da União (AGU - Brazil), where I had the opportunity to develop systems that truly impact the public sector. There I learned hands-on about teamwork, development best practices, and how to deliver efficient solutions.",
+  "aboutMeText4": "Currently, I'm specializing in Backend development with Java Spring Boot, but I also have cloud computing skills (AWS certified!)",
+  "softSkillsSectionTitle": "Soft Skills",
+  "skills": {
+    "comunicacao": {
+      "titulo": "Effective Communication",
+      "descricao": "Ability to express ideas clearly and concisely, facilitating collaboration with team members and clients."
+    },
+    "trabalhoEquipe": {
+      "titulo": "Teamwork",
+      "descricao": "Ability to work collaboratively, contributing skills and ideas to achieve common goals."
+    },
+    "adaptabilidade": {
+      "titulo": "Adaptability",
+      "descricao": "Ability to adapt to new challenges and environments, effectively managing changes and unexpected situations."
+    },
+    "resolucaoProblemas": {
+      "titulo": "Problem Solving",
+      "descricao": "Ability to identify, analyze and solve problems effectively with creative and innovative solutions."
+    }
+  },
+  "hardSkillsSectionTitle": "Hard Skills",
+  "contractedServicesSectionTitle": "Services Offered",
+  "contractedServices": {
+    "criacaoSites": {
+      "titulo": "Website Development",
+      "descricao": "I transform your ideas into professional, attractive websites designed to communicate your message clearly and effectively."
+    },
+    "criacaoLanding": {
+      "titulo": "Landing Page Creation",
+      "descricao": "I design impactful, optimized landing pages to convert visitors into customers."
+    },
+    "otimizacaoSEO": {
+      "titulo": "SEO Optimization",
+      "descricao": "I improve your site's search engine visibility through advanced SEO strategies to increase organic traffic."
+    },
+    "consumoAPI": {
+      "titulo": "REST API Integration",
+      "descricao": "I connect and integrate APIs to add advanced functionality to your website or application, ensuring a dynamic user experience."
+    }
+  },
+  "projectsSectionTitle": "Projects",
+  "projectsSectionSubtitle": "Click on a card to see a modal with more details about each project.",
+  "projectsData": [
+    {
+      "id": "portfolio",
+      "cover": "/projects/portfolio-cover.png",
+      "title": "(My Website) - Portfolio",
+      "description": "Portfolio to showcase my skills and experiences.",
+      "longText": "Project architecture, reusable components, simple CI, focus on performance, accessibility and internationalization.",
+      "techs": ["Typescript", "Html", "Tailwind", "React", "Git", "Redux", "Storybook"],
+      "links": { "demo": "#", "repo": "https://github.com/..." }
+    }
+  ]
+}

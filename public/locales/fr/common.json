@@ -1,0 +1,66 @@
+{
+  "name": "Ana Beatriz Mota Soares",
+  "title": "Développeuse Fullstack",
+  "about": "À propos de moi",
+  "softSkills": "Mes Soft Skills",
+  "hardSkills": "Mes Hard Skills",
+  "services": "Mes services",
+  "projects": "Mes Projets",
+  "aboutMeTitle": "Qui suis-je ?",
+  "aboutMeText1": "👋 Bonjour, je suis Ana !",
+  "aboutMeText2": "Mon parcours dans la technologie a commencé tôt, à 14 ans, lorsque j'ai intégré un lycée technique en Informatique et découvert ma passion pour résoudre des problèmes avec du code. Après avoir participé à des événements de robotique et mené des projets scientifiques, j'ai poursuivi dans ce domaine et je suis aujourd'hui Développeuse Junior en Java, travaillant à distance et relevant chaque défi avec enthousiasme.",
+  "aboutMeText3": "Auparavant, j'ai effectué un stage de deux ans à l'Advocacia-Geral da União (AGU - Brésil), où j'ai eu l'opportunité de développer des systèmes ayant un impact réel sur le secteur public. C'est là que j'ai appris concrètement le travail d'équipe, les bonnes pratiques de développement et comment livrer des solutions efficaces.",
+  "aboutMeText4": "Actuellement, je me spécialise dans le développement Backend avec Java Spring Boot, mais j'ai également des compétences en cloud computing (AWS, je suis certifiée !)",
+  "softSkillsSectionTitle": "Soft Skills",
+  "skills": {
+    "comunicacao": {
+      "titulo": "Communication efficace",
+      "descricao": "Capacité à exprimer des idées clairement et de manière concise, facilitant la collaboration avec les collègues et clients."
+    },
+    "trabalhoEquipe": {
+      "titulo": "Travail d'équipe",
+      "descricao": "Capacité à travailler en collaboration, en contribuant avec ses compétences et idées pour atteindre des objectifs communs."
+    },
+    "adaptabilidade": {
+      "titulo": "Adaptabilité",
+      "descricao": "Capacité à s'adapter à de nouveaux défis et environnements, en gérant efficacement les changements et imprévus."
+    },
+    "resolucaoProblemas": {
+      "titulo": "Résolution de problèmes",
+      "descricao": "Capacité à identifier, analyser et résoudre des problèmes de manière efficace avec des solutions créatives et innovantes."
+    }
+  },
+  "hardSkillsSectionTitle": "Hard Skills",
+  "contractedServicesSectionTitle": "Services proposés",
+  "contractedServices": {
+    "criacaoSites": {
+      "titulo": "Création de sites web",
+      "descricao": "Je transforme vos idées en un site professionnel et attractif, conçu pour transmettre votre message de manière claire et efficace."
+    },
+    "criacaoLanding": {
+      "titulo": "Création de Landing Pages",
+      "descricao": "Je conçois des pages d'atterrissage percutantes et optimisées pour convertir les visiteurs en clients."
+    },
+    "otimizacaoSEO": {
+      "titulo": "Optimisation SEO",
+      "descricao": "J'améliore la visibilité de votre site dans les moteurs de recherche grâce à des stratégies SEO avancées pour augmenter le trafic organique."
+    },
+    "consumoAPI": {
+      "titulo": "Intégration d'API REST",
+      "descricao": "Je connecte et intègre des API pour ajouter des fonctionnalités avancées à votre site ou application, garantissant une expérience utilisateur dynamique."
+    }
+  },
+  "projectsSectionTitle": "Projets",
+  "projectsSectionSubtitle": "En cliquant sur une carte, vous verrez une fenêtre avec plus de détails sur chaque projet.",
+  "projectsData": [
+    {
+      "id": "portfolio",
+      "cover": "/projects/portfolio-cover.png",
+      "title": "(Mon Site) - Portfolio",
+      "description": "Portfolio pour mettre en valeur mes compétences et expériences.",
+      "longText": "Architecture du projet, composants réutilisables, CI simple, focus sur la performance, accessibilité et internationalisation.",
+      "techs": ["Typescript", "Html", "Tailwind", "React", "Git", "Redux", "Storybook"],
+      "links": { "demo": "#", "repo": "https://github.com/..." }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Ana Beatriz Mota Soares",
+  "title": "Desenvolvedora Fullstack",
+  "about": "Sobre mim",
+  "softSkills": "Minhas Soft Skills",
+  "hardSkills": "Minhas Hard Skills",
+  "services": "Meus serviços contratáveis",
+  "projects": "Meus Projetos",
+  "aboutMeTitle": "Quem sou eu?",
+  "aboutMeText1": "👋 Olá, eu sou a Ana!",
+  "aboutMeText2": "Minha jornada na tecnologia começou cedo, aos 14 anos, quando entrei no técnico em Informática e me apaixonei por resolver problemas com código. Depois de participar de eventos de robótica e me envolver em projetos científicos, segui meu caminho na área e hoje sou Desenvolvedora Júnior em Java, trabalhando remotamente e aproveitando cada desafio que aparece.",
+  "aboutMeText3": "Antes disso, passei dois anos como estagiária na Advocacia-Geral da União (AGU), onde tive a oportunidade de desenvolver sistemas que realmente impactam o setor público. Foi lá que aprendi na prática sobre trabalho em equipe, boas práticas de desenvolvimento e como entregar soluções eficientes.",
+  "aboutMeText4": "Atualmente, meu foco é Backend com Java Spring Boot, mas também tenho um pé na nuvem (AWS, afinal, sou certificada!)",
+  "softSkillsSectionTitle": "Soft Skills",
+  "skills": {
+    "comunicacao": {
+      "titulo": "Comunicação eficaz",
+      "descricao": "Capacidade de expressar ideias de forma clara e concisa, facilitando a colaboração com colegas de equipe e clientes."
+    },
+    "trabalhoEquipe": {
+      "titulo": "Trabalho em equipe",
+      "descricao": "Habilidade de trabalhar de forma colaborativa em equipe, contribuindo com suas habilidades e ideias para alcançar objetivos comuns."
+    },
+    "adaptabilidade": {
+      "titulo": "Adaptabilidade",
+      "descricao": "Capacidade de se adaptar a novos desafios e ambientes de trabalho, lidando de forma eficaz com mudanças e imprevistos."
+    },
+    "resolucaoProblemas": {
+      "titulo": "Resolução de problemas",
+      "descricao": "Capacidade de identificar, analisar e resolver problemas de forma eficaz, buscando soluções criativas e inovadoras."
+    }
+  },
+  "hardSkillsSectionTitle": "Hard Skills",
+  "contractedServicesSectionTitle": "Serviços contratáveis",
+  "contractedServices": {
+    "criacaoSites": {
+      "titulo": "Criação de Sites",
+      "descricao": "Transformo suas ideias em um site profissional e atrativo, focado em transmitir sua mensagem de forma clara e eficaz."
+    },
+    "criacaoLanding": {
+      "titulo": "Criação de Landing Pages",
+      "descricao": "Crio páginas de destino impactantes e otimizadas para converter visitantes em clientes."
+    },
+    "otimizacaoSEO": {
+      "titulo": "Otimização de ",
+      "descricao": ""
+    },
+    "consumoAPI": {
+      "titulo": "Conexão/Consumo de REST API's",
+      "descricao": "Integro e consumo APIs de forma eficiente para proporcionar funcionalidades avançadas ao seu site ou aplicativo, garantindo uma experiência de usuário dinâmica e interativa."
+    }
+  },
+  "projectsSectionTitle": "Projetos",
+  "projectsSectionSubtitle": "Ao clicar em um card você verá um modal com mais detalhes sobre cada projeto.",
+  "projectsData": [
+  {
+    "id": "portfolio",
+    "cover": "/projects/portfolio-cover.png",
+    "title": "(Meu Site) – Portfólio",
+    "description": "Portfólio para destacar habilidades e experiências.",
+    "longText": "Arquitetura do projeto, componentes reutilizáveis, CI simples, foco em performance, acessibilidade e i18n.",
+    "techs": ["Typescript", "Html", "Tailwind", "React", "Git", "Redux", "Storybook"],
+    "links": { "demo": "#", "repo": "https://github.com/..." }
+  }
+]
+}
